@@ -1,0 +1,9 @@
+# Optimization and evidence
+
+Conservative mode collapses extra spacing and repeated eligible lines. Balanced also shortens introductory phrases, redundant wording and adjacent repeated words. Aggressive trims selected qualifiers and requires confirmation. Fences and lines containing common protected syntax, numbers, negations and format markers are skipped by wording rules. These heuristics cannot recognize every language, name, equation or dependency. Check the diff before using any change.
+
+The live panel offers editable suggestions and an error excerpt for long logs. Undo requires the applied text to still match. The standalone editor does not submit or store drafts. Accepted reductions reflect in-chat Apply actions excluding Undo. A normalized matching user message within one hour in the same conversation or from a new-chat draft can mark an edit as submitted. Matching is inferred and may miss later edits or match unrelated identical text.
+
+Evidence uses normalized SHA-256 hashes, sampled term frequency and smoothed inverse document frequency, cosine similarity (default 0.85) and set overlap. Similarity checks the preceding 80 prompts after a vocabulary overlap filter. Samples contain up to 256 term hashes. Long paragraphs use up to 40 fingerprints. Repeated code uses 75% Jaccard overlap. Log detection looks for eight log-like lines. Follow-up cues include requests for shorter explanations after responses above 500 tokens. Visible context crossing 8,000 tokens prompts a handoff suggestion with zero claimed savings.
+
+Exact repeats can contribute the full prompt, similar prompts one quarter, code and logs up to half, repeated paragraphs a fraction and formatting the estimated rule delta. Findings share a per-message allowance capped at input length. These are opportunities for review. No rule establishes necessity or semantic equivalence.
